@@ -1,2 +1,2 @@
 # Data-Structure-Lab
-I heckin love data structures
+hmmm kerintingnya rambut rasa nak cium mulut dia
